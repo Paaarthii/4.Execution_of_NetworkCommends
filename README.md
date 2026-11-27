@@ -28,34 +28,44 @@ This commands includes
 
 ## Output
 # 1.netstat
-<img width="902" height="807" alt="image" src="https://github.com/user-attachments/assets/6b63ba87-5ada-411b-a921-aedaaef3492c" />
+<img width="827" height="955" alt="Screenshot 2026-11-27 085848" src="https://github.com/user-attachments/assets/9171ab23-043b-40e4-b576-71e5dcf64cb7" />
+
 
 # 2.ipconfig
-<img width="1010" height="888" alt="image" src="https://github.com/user-attachments/assets/37d91426-db5f-44d1-8fec-2932d0ca919e" />
+<img width="823" height="875" alt="Screenshot 2026-11-27 085904" src="https://github.com/user-attachments/assets/29d71d7a-70d1-4c30-98ac-f231952f82f4" />
 
 # 3.ping
-<img width="883" height="305" alt="image" src="https://github.com/user-attachments/assets/827cebc5-b6c5-4991-891c-c5f873bdc4ce" />
+<img width="775" height="277" alt="Screenshot 2026-11-27 085916" src="https://github.com/user-attachments/assets/6b67c7d1-1d44-45ec-96bf-0aabdb12f133" />
+
 
 # 4.tracert
-<img width="697" height="368" alt="image" src="https://github.com/user-attachments/assets/28aa7fd2-c1db-4e83-a1eb-2e4b489bc4ca" />
+<img width="637" height="280" alt="Screenshot 2026-11-27 085930" src="https://github.com/user-attachments/assets/0c3f4827-64e0-4565-880f-4726f84de965" />
+
 
 # 5.nslookup
-<img width="584" height="341" alt="image" src="https://github.com/user-attachments/assets/057c0849-e8c6-46d7-9f69-2110431cf963" />
+
+<img width="560" height="497" alt="Screenshot 2026-11-27 090102" src="https://github.com/user-attachments/assets/768f6a97-eaad-4123-9303-e3ad6525b14f" />
+
 
 # 6.getmac
-<img width="1009" height="203" alt="image" src="https://github.com/user-attachments/assets/07afa602-8358-4cbe-acb6-a71d83eb5e89" />
+
+<img width="901" height="177" alt="Screenshot 2026-11-27 090142" src="https://github.com/user-attachments/assets/e52ee1ec-869c-4bd2-9cb1-53ca87ad6fc9" />
 
 # 7.hostname
-<img width="543" height="69" alt="image" src="https://github.com/user-attachments/assets/e558def6-07f4-45e8-8789-f858c417311c" />
+
+<img width="292" height="95" alt="Screenshot 2026-11-27 090147" src="https://github.com/user-attachments/assets/80aee429-eb5a-4f6f-8b5b-0c5b64b2db8a" />
 
 # 8.nbtstat
-<img width="1226" height="609" alt="image" src="https://github.com/user-attachments/assets/a596271e-d262-4fbc-9cbb-ef9707b640ce" />
+
+<img width="931" height="565" alt="Screenshot 2026-11-27 090213" src="https://github.com/user-attachments/assets/f4645965-6a23-4be2-ad35-7cbc5235ec09" />
 
 # 9.arp
-<img width="1130" height="792" alt="image" src="https://github.com/user-attachments/assets/acfd97d8-3bb2-4d32-bf71-94378cd2dcbf" />
+<img width="1023" height="785" alt="Screenshot 2026-11-27 090314" src="https://github.com/user-attachments/assets/a48ebe7f-d936-4eaf-934f-326bedd541b1" />
 
 # 10.systeminfo
-<img width="1298" height="995" alt="image" src="https://github.com/user-attachments/assets/cd24d439-5efc-4c5c-967c-6f79b4b6684b" />
+
+
+<img width="720" height="972" alt="Screenshot 2026-11-27 090345" src="https://github.com/user-attachments/assets/cdedbe09-edd0-4d07-9090-5967e44877d5" />
 
 ## Result
 Thus Execution of Network commands Performed.
